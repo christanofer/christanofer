@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hey, I'm Christan!
 
-<!--
-**christanofer/christanofer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BUSINESS × DATA × AI
 
-Here are some ideas to get you started:
+**Operations & Business Development → Data Analytics & Generative AI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe good business decisions start with understanding the problem and using data to find better solutions.
+
+My journey started in Operations and Business Development, where I gained practical experience in team management, revenue tracking, inventory management and process improvement.
+
+Now, I'm combining my business experience with technology to explore how Data Analytics and Generative AI can solve real-world business problems.
+
+### 🚀 Currently Learning
+- 🐍 Python
+- 📊 SQL & Data Analytics
+- 📈 Power BI & Excel
+- 🤖 Generative AI
+- 💡 Business Intelligence
+
+### 🎯 My Interests
+- Data Analytics
+- Business Intelligence
+- Business Strategy & Operations
+- Process Improvement
+- AI-powered Business Solutions
+
+### 🌱 My Philosophy
+
+**Learn. Build. Analyse. Improve.**
+
+I'm documenting my learning journey one project at a time.
+
+---
+
+*Building my next chapter, one project at a time.* 🚀
