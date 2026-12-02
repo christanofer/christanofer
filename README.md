@@ -1,3 +1,4 @@
+![Christan - Business Data AI](github-banner.png)
 # 👋 Hey, I'm Christan!
 
 ### BUSINESS × DATA × AI
