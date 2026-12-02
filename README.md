@@ -47,3 +47,26 @@ I'm documenting my learning journey one project at a time.
 ---
 
 *Building my next chapter, one project at a time.* 🚀
+
+
+---
+
+## 📂 Featured Projects
+
+| Project | Description | Status |
+|---|---|---|
+| 🐍 Python Learning Journey | Python fundamentals and coding exercises | 🟡 Learning |
+| 📊 Business Sales Analysis | Exploring business sales using Python | 🔵 Planned |
+| 📈 Restaurant Analytics | Sales and operations dashboard | 🔵 Planned |
+| 🤖 GenAI Business Assistant | Exploring AI-powered business analytics | 🔵 Planned |
+
+---
+
+## 💡 My Approach
+
+I enjoy connecting business knowledge with technology.
+
+My goal is to use data, analytics and AI to understand business challenges and develop practical solutions.
+
+**Learn → Build → Analyse → Improve**
+
